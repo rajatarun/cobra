@@ -1200,7 +1200,7 @@ func (c *Command) ValidateRequiredFlags() error {
 	return nil
 }
 
-// checkCommandGroups checks if a command has been added to a group that does not exists.
+// checkCommandGroups checks if a command has been added to a group that does not exist.
 // If so, we panic because it indicates a coding error that should be corrected.
 func (c *Command) checkCommandGroups() {
 	for _, sub := range c.commands {
