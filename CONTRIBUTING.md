@@ -33,7 +33,7 @@ If you have questions regarding Cobra, feel free to ask it in the community
    code under this project's license.
 1. Tests: If you are submitting code, please ensure you have adequate tests
    for the feature. Tests can be run via `go test ./...` or `make test`.
-1. Since this is golang project, ensure the new code is properly formatted to
+1. Since this is a golang project, ensure the new code is properly formatted to
    ensure code consistency. Run `make all`.
 
 ### Quick steps to contribute
